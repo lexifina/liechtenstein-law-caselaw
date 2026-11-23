@@ -1,0 +1,11 @@
+{
+  "path": "liechtenstein/national/caselaw",
+  "name": "Liechtenstein: case law",
+  "language": "de",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "li/national/caselaw",
+  "coverage": "4,246 decisions of the Staatsgerichtshof, Oberster Gerichtshof, Verwaltungsgerichtshof and Obergericht, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

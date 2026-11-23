@@ -1,0 +1,1 @@
+Built by Lexifina's licaselaw scripts: fetch.py reads every court and year list on gerichtsentscheide.li and each decision page (HTML text, or the text layer of the embedded PDF); build.py writes one file and one commit per decision in decision-date order and leaves out protected matters.
